@@ -6,26 +6,32 @@
 <h1 align="center">Hi, I'm Mohammad Khurram</h1>
 
 <p align="center">
-  Cloud & DevOps
-  Open to Internships and Entry-Level Opportunities
+  Computer Science, Geology and AI
 </p>
 
-🔍 About Me  
--  B.Tech Graduate | Class of 2025  
--  Focused on Cloud Computing & DevOps  
--  Actively seeking internships and entry-level roles in cloud technologies  
+## About me
 
-🛠️ Technologies & Tools  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)  
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)  
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat&logo=googlecloud&logoColor=white)  
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white)  
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)  
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=github-actions&logoColor=white)  
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)  
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)  
+- B.Tech in Computer Science Engineering, Class of 2025
+- Diploma in Geology, Aligarh Muslim University
+- Over a year of contract work testing AI models on geology and remote sensing problems
+- Looking for a research master's in remote sensing or geophysics, Fall 2027
 
-Looking to Connect  
-  [LinkedIn](https://www.linkedin.com/in/mohammad-khurram-721734227)  
-  Email: mdkhurram91@gmail.com  
-  Open to collaboration on beginner-friendly DevOps or Cloud projects
+## Current project
+
+**Fault and lineament mapping from elevation data, Jacksboro Fault, USA (in progress)**
+
+- 136 lineaments and the drainage network mapped over 954 km² with a Python workflow
+- Main northwest trend of 150.5° agrees with the published fault direction (N30°W, or 150°)
+- Both main trends tested against 199 random terrain models (p = 0.03 and 0.015)
+
+## Skills
+
+- **Geology:** mineralogy, petrology, structural geology, stratigraphy, geomorphology
+- **Remote sensing:** image interpretation, lineament and drainage mapping from elevation data
+- **AI:** model evaluation, red-teaming, RLHF, scoring criteria
+- **Coding:** Python (basic), JavaScript, Node.js, MongoDB, Git, Docker, Linux
+
+## Contact
+
+- Email: mdkhurram91@gmail.com
+- [LinkedIn](https://www.linkedin.com/in/mohammad-khurram-721734227)

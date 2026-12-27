@@ -1,6 +1,6 @@
 <!-- Cover Image -->
 <p align="center">
-  <img src="https://i.postimg.cc/N0Gt2FJ2/Black-and-White-Simple-Name-Linked-In-Article-Cover-Image.png" alt="Cover Banner" width="100%" />
+  <img src="assets/banner.png" alt="Mohammad Khurram, Geology, Remote Sensing and AI" width="100%" />
 </p>
 
 <h1 align="center">Hi, I'm Mohammad Khurram</h1>
